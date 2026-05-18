@@ -40,15 +40,15 @@ int main(void) {
 M.Sc. Cyber Security student at [NFSU](https://www.nfsu.ac.in/) and DevSecOps Engineer at Lixta Networks,
 working on cloud security, CI/CD hardening, and infrastructure automation across AWS and Azure.
 
-Founder of [@Nova-Kernels](https://github.com/Nova-Kernels) — custom Android Linux kernels for Xiaomi MT6785 targeting Android 15,
+Founder of [@Nova-Kernels](https://github.com/Nova-Kernels) - custom Android Linux kernels for Xiaomi MT6785 targeting Android 15,
 with KernelSU integration, CPU scheduler tuning, and I/O optimisations.
 
 CTF competitor on [TryHackMe](https://tryhackme.com/p/Wahid2584) (Top 2% globally) across pwn, crypto, RE, binary exploitation, web, and forensics.
 
 My active projects:
-- [**Sentry**](https://github.com/Wahid7852/Sentry) — runtime dependency threat detection across pip/npm/cargo with CVE enforcement via OSV API
-- [**CIVIC Sentinel**](https://github.com/Wahid7852/civic-sentinel) — Aadhaar anomaly detection using Isolation Forest, Z-score, and LOF with a Streamlit dashboard
-- [**UnTor**](https://github.com/Wahid7852/untor-tor) — Tor circuit reconstruction from PCAP via Stem and flow-timing correlation
+- [**Sentry**](https://github.com/Wahid7852/Sentry) - runtime dependency threat detection across pip/npm/cargo with CVE enforcement via OSV API
+- [**CIVIC Sentinel**](https://github.com/Wahid7852/civic-sentinel) - Aadhaar anomaly detection using Isolation Forest, Z-score, and LOF with a Streamlit dashboard
+- [**UnTor**](https://github.com/Wahid7852/untor-tor) - Tor circuit reconstruction from PCAP via Stem and flow-timing correlation
 
 Check my [site](https://wahid7852.tech) for more.
 
