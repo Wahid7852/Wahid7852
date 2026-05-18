@@ -1,4 +1,5 @@
 # Hey, I'm Wahid 👋
+![Profile Views](https://komarev.com/ghpvc/?username=Wahid7852&style=flat-square&color=blue)
 
 ```c
 #include <stdio.h>
