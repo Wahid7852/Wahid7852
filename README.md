@@ -18,7 +18,7 @@ int main(void) {
         .name   = "Abdul Wahid Khan",
         .edu    = "M.Sc. Cyber Security — NFSU (pursuing)",
         .kernel = "Nova-Kernels · MT6785 · Android 15 · KernelSU",
-        .thm    = "TryHackMe Top 2% · GURU [0xC] · 108 rooms",
+        .thm    = "TryHackMe Top 1% Globally",
         .skills = { "penetration testing", "kernel development",
                     "cloud security", "binary exploitation",
                     "DevSecOps", "CTF" },
