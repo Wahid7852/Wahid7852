@@ -38,13 +38,11 @@ int main(void) {
 }
 ```
 
-M.Sc. Cyber Security student at [NFSU](https://www.nfsu.ac.in/) and DevSecOps Engineer at Lixta Networks,
-working on cloud security, CI/CD hardening, and infrastructure automation across AWS and Azure.
+M.Sc. Cyber Security student at [NFSU](https://www.nfsu.ac.in/) working on cloud security, CI/CD hardening, and infrastructure automation across AWS and Azure.
 
-Founder of [@Nova-Kernels](https://github.com/Nova-Kernels) - custom Android Linux kernels for Xiaomi MT6785 targeting Android 15,
-with KernelSU integration, CPU scheduler tuning, and I/O optimisations.
+[@Nova-Kernels](https://github.com/Nova-Kernels) - custom Android Linux kernels for Xiaomi MT6785 targeting Android 15, with KernelSU integration, CPU scheduler tuning, and I/O optimisations.
 
-CTF competitor on [TryHackMe](https://tryhackme.com/p/Wahid2584) (Top 2% globally) across pwn, crypto, RE, binary exploitation, web, and forensics.
+CTF competitor on [TryHackMe](https://tryhackme.com/p/Wahid2584) across pwn, crypto, RE, binary exploitation, web, and forensics.
 
 My active projects:
 - [**Sentry**](https://github.com/Wahid7852/Sentry) - runtime dependency threat detection across pip/npm/cargo with CVE enforcement via OSV API
